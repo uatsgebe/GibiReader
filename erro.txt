@@ -1,0 +1,213 @@
+﻿Resolving dependencies...
+Downloading packages...
+  code_assets 1.2.1 (2.2.0 available)
+  cross_file 0.3.5+5 (0.4.1 available)
+  cupertino_icons 1.0.9 (2.0.0 available)
+  file_picker 8.0.0 (13.6.3 available)
+  hooks 2.0.2 (2.2.0 available)
+  material_color_utilities 0.13.0 (0.13.1 available)
+  objective_c 9.5.0 (9.6.4 available)
+  record_use 0.6.0 (1.1.1 available)
+< test_api 0.7.12 (was 0.7.14) (0.7.16 available)
+  win32 5.15.0 (6.4.0 available)
+These packages are no longer being depended on:
+- listen 1.0.1
+Changed 2 dependencies!
+10 packages have newer versions incompatible with dependency constraints.
+Try `flutter pub outdated` for more information.
+flutter : Package file_picker:linux references file_picker:linux as the 
+default plugin, but it does not provide an inline implementation.
+No linha:1 caractere:1
++ flutter run 2>&1 | Out-File -Encoding utf8 erro.txt
++ ~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Package file_pi...implement 
+   ation.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Ask the maintainers of file_picker to either avoid referencing a default 
+implementation via `platforms: linux: default_package: file_picker` or 
+add an inline implementation to file_picker via `platforms: linux:` 
+`pluginClass` or `dartPluginClass`.
+
+Package file_picker:macos references file_picker:macos as the default 
+plugin, but it does not provide an inline implementation.
+Ask the maintainers of file_picker to either avoid referencing a default 
+implementation via `platforms: macos: default_package: file_picker` or 
+add an inline implementation to file_picker via `platforms: macos:` 
+`pluginClass` or `dartPluginClass`.
+
+Package file_picker:windows references file_picker:windows as the 
+default plugin, but it does not provide an inline implementation.
+Ask the maintainers of file_picker to either avoid referencing a default 
+implementation via `platforms: windows: default_package: file_picker` or 
+add an inline implementation to file_picker via `platforms: windows:` 
+`pluginClass` or `dartPluginClass`.
+
+Package file_picker:linux references file_picker:linux as the default 
+plugin, but it does not provide an inline implementation.
+Ask the maintainers of file_picker to either avoid referencing a default 
+implementation via `platforms: linux: default_package: file_picker` or 
+add an inline implementation to file_picker via `platforms: linux:` 
+`pluginClass` or `dartPluginClass`.
+
+Package file_picker:macos references file_picker:macos as the default 
+plugin, but it does not provide an inline implementation.
+Ask the maintainers of file_picker to either avoid referencing a default 
+implementation via `platforms: macos: default_package: file_picker` or 
+add an inline implementation to file_picker via `platforms: macos:` 
+`pluginClass` or `dartPluginClass`.
+
+Package file_picker:windows references file_picker:windows as the 
+default plugin, but it does not provide an inline implementation.
+Ask the maintainers of file_picker to either avoid referencing a default 
+implementation via `platforms: windows: default_package: file_picker` or 
+add an inline implementation to file_picker via `platforms: windows:` 
+`pluginClass` or `dartPluginClass`.
+
+Package file_picker:linux references file_picker:linux as the default 
+plugin, but it does not provide an inline implementation.
+Ask the maintainers of file_picker to either avoid referencing a default 
+implementation via `platforms: linux: default_package: file_picker` or 
+add an inline implementation to file_picker via `platforms: linux:` 
+`pluginClass` or `dartPluginClass`.
+
+Package file_picker:macos references file_picker:macos as the default 
+plugin, but it does not provide an inline implementation.
+Ask the maintainers of file_picker to either avoid referencing a default 
+implementation via `platforms: macos: default_package: file_picker` or 
+add an inline implementation to file_picker via `platforms: macos:` 
+`pluginClass` or `dartPluginClass`.
+
+Package file_picker:windows references file_picker:windows as the 
+default plugin, but it does not provide an inline implementation.
+Ask the maintainers of file_picker to either avoid referencing a default 
+implementation via `platforms: windows: default_package: file_picker` or 
+add an inline implementation to file_picker via `platforms: windows:` 
+`pluginClass` or `dartPluginClass`.
+
+Package file_picker:linux references file_picker:linux as the default 
+plugin, but it does not provide an inline implementation.
+Ask the maintainers of file_picker to either avoid referencing a default 
+implementation via `platforms: linux: default_package: file_picker` or 
+add an inline implementation to file_picker via `platforms: linux:` 
+`pluginClass` or `dartPluginClass`.
+
+Package file_picker:macos references file_picker:macos as the default 
+plugin, but it does not provide an inline implementation.
+Ask the maintainers of file_picker to either avoid referencing a default 
+implementation via `platforms: macos: default_package: file_picker` or 
+add an inline implementation to file_picker via `platforms: macos:` 
+`pluginClass` or `dartPluginClass`.
+
+Package file_picker:windows references file_picker:windows as the 
+default plugin, but it does not provide an inline implementation.
+Ask the maintainers of file_picker to either avoid referencing a default 
+implementation via `platforms: windows: default_package: file_picker` or 
+add an inline implementation to file_picker via `platforms: windows:` 
+`pluginClass` or `dartPluginClass`.
+
+Package file_picker:linux references file_picker:linux as the default 
+plugin, but it does not provide an inline implementation.
+Ask the maintainers of file_picker to either avoid referencing a default 
+implementation via `platforms: linux: default_package: file_picker` or 
+add an inline implementation to file_picker via `platforms: linux:` 
+`pluginClass` or `dartPluginClass`.
+
+Package file_picker:macos references file_picker:macos as the default 
+plugin, but it does not provide an inline implementation.
+Ask the maintainers of file_picker to either avoid referencing a default 
+implementation via `platforms: macos: default_package: file_picker` or 
+add an inline implementation to file_picker via `platforms: macos:` 
+`pluginClass` or `dartPluginClass`.
+
+Package file_picker:windows references file_picker:windows as the 
+default plugin, but it does not provide an inline implementation.
+Ask the maintainers of file_picker to either avoid referencing a default 
+implementation via `platforms: windows: default_package: file_picker` or 
+add an inline implementation to file_picker via `platforms: windows:` 
+`pluginClass` or `dartPluginClass`.
+
+Launching lib\main.dart on SM A546E in debug mode...
+Running Gradle task 'assembleDebug'...                          
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::load has been called by 
+net.rubygrapefruit.platform.internal.NativeLibraryLoader in an unnamed 
+module (file:/C:/Users/psico/.gradle/wrapper/dists/gradle-9.3.1-all/9ot9r
+568e8zfvvd4mn8rbu1j0/gradle-9.3.1/lib/native-platform-0.22-milestone-29.j
+ar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for 
+callers in this module
+WARNING: Restricted methods will be blocked in a future release unless 
+native access is enabled
+
+Checking the license for package NDK (Side by side) 28.2.13676358 in C:\Users\psico\AppData\Local\Android\Sdk\licenses
+License for package NDK (Side by side) 28.2.13676358 accepted.
+Preparing "Install NDK (Side by side) 28.2.13676358 v.28.2.13676358".
+"Install NDK (Side by side) 28.2.13676358 v.28.2.13676358" ready.
+Installing NDK (Side by side) 28.2.13676358 in C:\Users\psico\AppData\Local\Android\Sdk\ndk\28.2.13676358
+"Install NDK (Side by side) 28.2.13676358 v.28.2.13676358" complete.
+"Install NDK (Side by side) 28.2.13676358 v.28.2.13676358" finished.
+
+FAILURE: Build completed with 2 failures.
+
+1: Task failed with an exception.
+-----------
+* Where:
+Build file 'C:\Users\psico\AppData\Local\Pub\Cache\hosted\pub.dev\unrar_f
+ile-1.1.0\android\build.gradle' line: 7
+
+* What went wrong:
+A problem occurred evaluating project ':unrar_file'.
+> Could not find method jcenter() for arguments [] on repository 
+container of type 
+org.gradle.api.internal.artifacts.dsl.DefaultRepositoryHandler.
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights from a Build Scan (powered by 
+Develocity).
+> Get more help at https://help.gradle.org.
+=========================================================================
+=====
+
+2: Task failed with an exception.
+-----------
+* What went wrong:
+A problem occurred configuring project ':unrar_file'.
+> Failed to notify project evaluation listener.
+   > java.lang.NullPointerException (no error message)
+   > 'kotlin-android' plugin requires one of the Android Gradle plugins.
+     Please apply one of the following plugins to ':unrar_file' project:
+     - com.android.application
+     	- com.android.library
+     	- com.android.dynamic-feature
+     	- com.android.test
+     	- com.android.instantapp
+     	- com.android.feature
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights from a Build Scan (powered by 
+Develocity).
+> Get more help at https://help.gradle.org.
+=========================================================================
+=====
+
+BUILD FAILED in 5m 24s
+Running Gradle task 'assembleDebug'...                            325,8s
+
+ÔöîÔöÇ Flutter Fix ÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÉ
+Ôöé [!] Starting AGP 9+, only the new DSL interface will be read.                                Ôöé
+Ôöé This results in a build failure when applying the Flutter Gradle plugin at C:\Projeto Kindle Ôöé
+Ôöé HQs\gibi_reader\android\app\build.gradle.kts.                                                Ôöé
+Ôöé                                                                                              Ôöé
+Ôöé To resolve this update flutter or opt out of `android.newDsl`.                               Ôöé
+Ôöé For instructions on how to opt out, see:                                                     Ôöé
+Ôöé https://developer.android.com/build/releases/agp-9-0-0-release-notes                         Ôöé
+Ôöé                                                                                              Ôöé
+Ôöé If you are not upgrading to AGP 9+, run `flutter analyze --suggestions` to check for         Ôöé
+Ôöé incompatible dependencies.                                                                   Ôöé
+ÔööÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÿ
+Error: Gradle task assembleDebug failed with exit code 1
